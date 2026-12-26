@@ -1,65 +1,21 @@
-<h1 align="center">Hi, I'm Mortada Elharrak 👋</h1>
+# Hi, I'm Mortada El Harrak 👋
 
-<p align="center">
-  <b>Senior Software Engineer · AI/ML Architect · Systems Designer</b><br/>
-  📍 Rabat, Morocco &nbsp;|&nbsp; 🇲🇦
-</p>
+**AI Engineer · Engineering student in AI & Data at SUPMTI (class of 2029)**  
+📍 Rabat, Morocco
 
----
+I'm interested in AI that runs on your own servers, so sensitive data stays private.
 
-## 🧠 About Me
+## Projects
 
-I'm a Senior Software Engineer and Systems Architect with a passion for **AI/ML infrastructure**, **multi-agent systems**, and **distributed computing**. I enjoy building production-grade systems that are scalable, intelligent, and maintainable.
+- **[OCRd](https://github.com/mortada7-11/OCRd)**: turns French and Arabic PDFs, scans and Word files into searchable PDF, Markdown, text and JSON. Runs fully offline.
+- **[mssql-mcpo-server](https://github.com/mortada7-11/mssql-mcpo-server)**: gives AI agents read-only access to SQL Server, with every query checked before it runs.
+- **[llamaRunner](https://github.com/mortada7-11/llamaRunner)**: runs a Gemma model on your own server with Docker and llama.cpp, behind an OpenAI-compatible API.
+- **[LocalAI](https://github.com/mortada7-11/LocalAI)**: a home AI stack in Docker Compose, with Ollama, Open WebUI, PostgreSQL, Qdrant and n8n.
 
-- 🤖 Designing and deploying **multi-agent AI systems** for enterprise use cases
-- 🌐 Running and optimising **LLMs locally** via Ollama and containerised stacks
-- 🧩 Researching **Federated Learning** and privacy-preserving edge ML
-- ⚙️ Building robust **DevOps pipelines** and cloud-native infrastructure
+## Tools
 
----
+Python · FastAPI · MCP · PaddleOCR · vLLM · llama.cpp · Ollama · Docker · PostgreSQL · SQL Server · Linux
 
-## 🛠️ Tech Stack
+## Contact
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-### AI / ML
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-
-### Infrastructure & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-
----
-
-## 🚀 Areas of Expertise
-
-| Domain | Key Skills |
-|---|---|
-| 🤖 LLM Engineering | Fine-tuning, inference optimisation, RAG pipelines, model quantisation |
-| 🕸️ Multi-Agent Systems | Agent orchestration, memory, tool-use, workflow automation |
-| ☁️ Cloud & DevOps | Docker, Kubernetes, CI/CD pipelines, IaC, N8N automation |
-| 🧩 Federated Learning | Edge ML, distributed model training, privacy-preserving AI |
-| 🖥️ Systems Architecture | Distributed systems, load balancing, reverse proxies, API design |
-
----
-
-## 🌍 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/mortada7-11"><img src="https://img.shields.io/badge/GitHub-mortada7--11-181717?style=flat&logo=github"/></a>
-</p>
-
----
-
-<p align="center"><i>"Build things that scale, design things that last."</i></p>
+[LinkedIn](https://www.linkedin.com/in/mortada-el-harrak-561931232/)
